@@ -18,10 +18,10 @@ Most recently the **sole QA** of a US edtech marketplace, where I built an auton
 Split *plan → drive → judge → report* into separate agents with their own rules. One prompt doing all four is where quality goes to die. The judge stage is where it actually comes from.
 
 **📊 Evals for agent output.**
-Grading LLM work against written, versioned criteria, so "is this good?" has an answer you can point at instead of a vibe. Built one to triage an AI chief-of-staff's daily and weekly reports, firing only when specific criteria tripped.
+Grading LLM work against written, versioned criteria, so "is this good?" has an answer you can point at instead of a vibe. Built an evaluation layer for an AI chief-of-staff that flagged its daily and weekly reports only when specific written criteria were met.
 
 **🧠 Knowledge bases as agent memory.**
-A structured, self-updating product knowledge base (23 documented areas, wired to Linear, Notion and Obsidian over MCP) is what keeps agent runs consistent as the product shifts underneath them. Most people skip this part. It is the part that makes the difference.
+A structured, self-updating product knowledge base (23 documented areas, wired to Linear, Notion and Obsidian over MCP) is what keeps agent runs consistent as the product shifts underneath them. It is the layer that makes the difference, and the easiest one to underestimate.
 
 **🎯 Real automation underneath.**
 Playwright and Page Object Model on web; Maestro plus reasoning-driven adb live-driving on mobile. The agent is worthless if the driving layer is flaky.
@@ -43,11 +43,17 @@ I re-verified every agent-reported repro step by hand before filing. The agent r
 
 ---
 
-## On the quiet contribution graph
+## Selected work
 
-Almost everything above sits behind an NDA or on private servers, so it does not show up here. That is a real limitation of this page, not a sign of an idle one — happy to walk through the architecture, the failure modes and the tradeoffs in a conversation.
+[**Shopping App QA Playground**](https://github.com/grkmuygunn/shopping-app-testing-lab) — full-stack e-commerce testing environment: Jest unit tests, Playwright E2E automation, GitHub Actions CI/CD, over 90% coverage.
 
-I also build for myself: a portfolio and FIRE projection app (FastAPI + SQLite, Expo / React Native, shipped as a signed Android build) with an LLM-driven opportunity scorer that pre-scores ~560 tickers deterministically, then sends the top candidates through a schema-validated LLM analysis. Private, because it holds my own financial data.
+---
+
+## Work you won't see here
+
+Most of my production QA and agent work lives in private repositories under NDA, so the public contribution graph tells only part of the story. I'm happy to discuss the architecture, the evaluation approach, the failure modes and the tradeoffs without exposing product details.
+
+I also build for myself: a portfolio and FIRE projection app (FastAPI + SQLite, Expo / React Native, shipped as a signed Android build) with an LLM-driven opportunity scorer that pre-scores approximately 560 tickers deterministically, then sends the top candidates through a schema-validated LLM analysis. The production instance and its financial data remain private.
 
 ---
 
@@ -61,4 +67,4 @@ I also build for myself: a portfolio and FIRE projection app (FastAPI + SQLite, 
 
 ### Open to remote QA / AI-for-QA engineering roles
 
-[LinkedIn](https://linkedin.com/in/grkmuygun) · seckingorkemuygun@gmail.com
+[LinkedIn](https://www.linkedin.com/in/grkmuygun) · [seckingorkemuygun@gmail.com](mailto:seckingorkemuygun@gmail.com)
