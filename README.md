@@ -45,7 +45,7 @@ I re-verified every agent-reported repro step by hand before filing. The agent r
 
 ## Selected work
 
-[**Shopping App QA Playground**](https://github.com/grkmuygunn/shopping-app-testing-lab) — full-stack e-commerce testing environment: Jest unit tests, Playwright E2E automation, GitHub Actions CI/CD, over 90% coverage.
+[**Shopping App QA Playground**](https://github.com/grkmuygunn/shopping-app-testing-lab) — full-stack e-commerce testing environment with Jest unit tests, Playwright E2E and API automation, and GitHub Actions CI, achieving over 90% unit-test coverage (enforced by thresholds in CI).
 
 ---
 
