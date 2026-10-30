@@ -61,7 +61,7 @@ I also build for myself: a portfolio and FIRE projection app (FastAPI + SQLite, 
 
 **QA Automation Engineer** at Toptal (Core Team), joined via the TopAcademy accelerator. Earlier: business analysis on payment systems at **Odeabank**, GRC consulting on RSA Archer for a major Turkish bank, and a DevOps traineeship at **Akinon**.
 
-**BSc Computer Engineering**, Istanbul Bilgi University · Based in Antalya, Türkiye (UTC+3)
+**BSc Computer Engineering**, Istanbul Bilgi University
 
 ---
 
